@@ -2,13 +2,20 @@
 コンソールアプリとクラスライブラリ(ビジネスロジック)でDIの試作
 
 ## 実行環境
+* .NET10SDK
 * .NET8SDK
 
 ## dotnetコマンド
-本ドキュメントで下記コマンドを発行  
-```sh
-dotnet run --project ConsoleApp/ConsoleApp.csproj
-```
+本ドキュメントで下記コマンドを発行
+* .NET10SDK
+  ```sh
+  dotnet run --project ConsoleApp/ConsoleApp.csproj
+  ```
+
+* .NET8SDK
+  ```sh
+  dotnet run --project ConsoleApp/ConsoleApp8.csproj
+  ```
 
 ### 実行結果
 **日時はダミー**
