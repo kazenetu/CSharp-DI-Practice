@@ -36,7 +36,7 @@ public sealed class FileLogger(string category, FileLoggerProvider provider) : I
 
     var now = DateTime.Now;
     var sb = new StringBuilder();
-    sb.Append($"{now:yyyyMMdd HH:mm:ss.fff} [{ToShort(logLevel)}] {category}");
+    sb.Append($"{now:yyyy/MM/dd HH:mm:ss.fff} [{ToShort(logLevel)}] {category}");
 
     if (eventId != 0)
       sb.Append($"[{eventId}]");
