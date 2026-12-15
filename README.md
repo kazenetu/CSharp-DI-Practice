@@ -9,12 +9,12 @@
 本ドキュメントで下記コマンドを発行
 * .NET10SDK
   ```sh
-  dotnet run --project ConsoleApp/ConsoleApp.csproj
+  dotnet run --project ConsoleApp10/ConsoleApp10.csproj
   ```
 
 * .NET8SDK
   ```sh
-  dotnet run --project ConsoleApp/ConsoleApp8.csproj
+  dotnet run --project ConsoleApp8/ConsoleApp8.csproj
   ```
 
 ### 実行結果
