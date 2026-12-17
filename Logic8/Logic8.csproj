@@ -14,9 +14,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="Resources/**/*.*">
+    <Compile Include="../src/Logic/**/*.cs" LinkBase="src" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="../src/Logic/Resources/**/*.*" Link="Resources/%(Filename)%(Extension)">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
+    </Content>
   </ItemGroup>
 
 </Project>
